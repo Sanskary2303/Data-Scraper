@@ -1,0 +1,9 @@
+.env
+*.csv
+test*
+*.json
+*.log
+
+# Python
+__pycache__/
+.venv/
